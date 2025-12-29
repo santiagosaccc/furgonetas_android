@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Tema principal de la app -->
+    <style name="Theme.FleetLink" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <!-- Colores principales -->
+        <item name="colorPrimary">#2563eb</item>
+        <item name="colorPrimaryVariant">#1e40af</item>
+        <item name="colorOnPrimary">#ffffff</item>
+
+        <item name="colorSecondary">#06b6d4</item>
+        <item name="colorSecondaryVariant">#0891b2</item>
+        <item name="colorOnSecondary">#000000</item>
+
+        <!-- Fondo por defecto -->
+        <item name="android:windowBackground">#000000</item>
+    </style>
+
+</resources>
+
